@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantinho da Beleza | Seu momento de cuidado</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="assets/logo.jpeg" alt="Cantinho da Beleza - Logo">
+                <span class="sr-only">Cantinho da Beleza</span>
+            </a>
+            <nav id="nav">
+                <button id="btn-mobile" aria-label="Abrir Menu" aria-haspopup="true" aria-controls="menu">
+                    <span id="hamburger"></span>
+                </button>
+                <ul id="menu" role="menu">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#depoimentos">Depoimentos</a></li>
+                    <li><a href="#contato">Agendamento</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Realce a sua beleza natural</h1>
+            <p>Um espaço exclusivo para você relaxar e renovar sua autoestima com profissionais qualificados.</p>
+            <a href="#contato" class="btn-primary">Agende seu horário</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="section-padding">
+        <div class="container grid-2">
+            <div class="sobre-img">
+                <img src="assets/salao.jpeg" alt="Interior do Cantinho da Beleza">
+            </div>
+            <div class="sobre-text">
+                <h2>O Cantinho da Beleza</h2>
+                <p>No Cantinho da Beleza, acreditamos que o cuidado pessoal vai além da estética. Nosso objetivo é
+                    proporcionar uma experiência relaxante e revigorante, utilizando produtos de alta qualidade e
+                    técnicas modernas.</p>
+                <p>Venha nos visitar e desfrute de um ambiente acolhedor feito especialmente para você.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="text-center">Nossos Serviços</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>Cabelo</h3>
+                    <p>Cortes modernos, coloração, mechas e tratamentos de hidratação profunda.</p>
+                </div>
+                <div class="card">
+                    <h3>Manicure & Pedicure</h3>
+                    <p>Alongamento em gel, esmaltação tradicional e cuidados com a saúde das unhas.</p>
+                </div>
+                <div class="card">
+                    <h3>Maquiagem</h3>
+                    <p>Produção completa para eventos, casamentos, formaturas e sociais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Antes e Depois -->
+    <section id="antes-depois" class="section-padding">
+        <div class="container">
+            <h2 class="text-center">Nossas Transformaçoes</h2>
+            <p class="section-subtitle text-center">Veja alguns dos resultados incríveis criados por nossos
+                especialistas</p>
+
+            <div class="gallery-grid">
+
+                <!-- Caso 1: Cabelo/Cachos -->
+                <div class="transformation-card">
+                    <div class="gallery-images">
+                        <div class="img-box antes">
+                            <span class="label">Antes</span>
+                            <img src="assets/cabelo-antes.jpeg" alt="Cabelo antes do procedimento">
+                        </div>
+                        <div class="img-box depois">
+                            <span class="label highlight">Depois</span>
+                            <img src="assets/cabelo-depois.jpeg" alt="Cabelo depois do procedimento">
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Design de Cachos & Hidratação</h3>
+                        <p>Transição capilar e definição com terapia de ozônio.</p>
+                    </div>
+                </div>
+
+                <!-- Caso 2: Maquiagem -->
+                <div class="transformation-card">
+                    <div class="gallery-images">
+                        <div class="img-box antes">
+                            <span class="label">Antes</span>
+                            <img src="assets/make-antes.jpeg" alt="Rosto antes da maquiagem">
+                        </div>
+                        <div class="img-box depois">
+                            <span class="label highlight">Depois</span>
+                            <img src="assets/make-depois.jpeg" alt="Rosto depois da maquiagem">
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Maquiagem Social</h3>
+                        <p>Produção iluminada com alta durabilidade para eventos.</p>
+                    </div>
+                </div>
+
+                <!-- Caso 3: Unhas -->
+                <div class="transformation-card">
+                    <div class="gallery-images">
+                        <div class="img-box antes">
+                            <span class="label">Antes</span>
+                            <img src="assets/unhas-antes.jpeg" alt="Unhas antes do alongamento">
+                        </div>
+                        <div class="img-box depois">
+                            <span class="label highlight">Depois</span>
+                            <img src="assets/unhas-depois.jpeg" alt="Unhas após alongamento em gel">
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Alongamento em Gel</h3>
+                        <p>Extensão natural com esmaltação premium em gel.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center cta-gallery">
+                <a href="#contato" class="btn-primary">Quero agendar minha transformação</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos (Carrossel) -->
+    <section id="depoimentos" class="section-padding">
+        <div class="container">
+            <h2 class="text-center">Quem frequenta, ama!</h2>
+
+            <div class="carousel-container">
+                <div class="carousel-track">
+
+                    <!-- Depoimento 1 -->
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"O Cantinho da Beleza é meu lugar favorito! O atendimento é
+                            impecável e o corte de cabelo superou todas as minhas expectativas. Recomendo de olhos
+                            fechados!"</p>
+                        <h4 class="testimonial-author">Mariana Silva</h4>
+                    </div>
+
+                    <!-- Depoimento 2 -->
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"Fiz minhas unhas em gel e a maquiagem para o meu casamento lá. O
+                            ambiente é super acolhedor e as profissionais são extremamente caprichosas."</p>
+                        <h4 class="testimonial-author">Juliana Ribeiro</h4>
+                    </div>
+
+                    <!-- Depoimento 3 -->
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"Melhor salão do bairro. Além do serviço ser de altíssima qualidade,
+                            o café é maravilhoso e a conversa é sempre ótima. Um verdadeiro momento de autocuidado."</p>
+                        <h4 class="testimonial-author">Fernanda Costa</h4>
+                    </div>
+
+                </div>
+
+                <!-- Botões de Navegação -->
+                <button class="carousel-btn prev-btn" aria-label="Depoimento anterior">&#10094;</button>
+                <button class="carousel-btn next-btn" aria-label="Próximo depoimento">&#10095;</button>
+
+                <!-- Indicadores (Bolinhas) -->
+                <div class="carousel-indicators">
+                    <span class="indicator active" data-index="0"></span>
+                    <span class="indicator" data-index="1"></span>
+                    <span class="indicator" data-index="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Agendamento / Contato -->
+    <section id="contato" class="section-padding bg-light">
+        <div class="container form-container">
+            <div class="form-header text-center">
+                <h2>Agende seu Momento</h2>
+                <p>Escolha os serviços desejados e a data de sua preferência. Entraremos em contato para confirmar!</p>
+            </div>
+
+            <form id="appointment-form" novalidate>
+                <!-- Campo: Nome -->
+                <div class="input-group">
+                    <label for="name">Seu Nome Completo *</label>
+                    <input type="text" id="name" name="name" placeholder="Ex: Maria Silva" required>
+                    <span class="error-message">Por favor, insira seu nome.</span>
+                </div>
+
+                <!-- Campo: Celular -->
+                <div class="input-group">
+                    <label for="phone">Seu WhatsApp *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Ex: (11) 99999-9999" required>
+                    <span class="error-message">Por favor, insira um número de telefone válido.</span>
+                </div>
+
+                <div class="grid-3-form">
+                    <!-- Campo: Serviço -->
+                    <div class="input-group">
+                        <label for="service">Serviço Desejado *</label>
+                        <select id="service" name="service" required>
+                            <option value="" disabled selected>Selecione um serviço...</option>
+                            <option value="Cabelo (Corte/Tratamento)">Cabelo (Corte / Tratamento)</option>
+                            <option value="Manicure & Pedicure">Manicure & Pedicure</option>
+                            <option value="Maquiagem Profissional">Maquiagem Profissional</option>
+                            <option value="Combo Completo (Cuidado Especial)">Combo Completo</option>
+                        </select>
+                        <span class="error-message">Selecione uma opção de serviço.</span>
+                    </div>
+
+                    <!-- Campo: Data -->
+                    <div class="input-group">
+                        <label for="date">Data *</label>
+                        <input type="date" id="date" name="date" required>
+                        <span class="error-message">Escolha uma data válida.</span>
+                    </div>
+
+                    <!-- Campo: Horário -->
+                    <div class="input-group">
+                        <label for="time">Horário *</label>
+                        <input type="time" id="time" name="time" required>
+                        <span class="error-message">Escolha um horário.</span>
+                    </div>
+                </div>
+
+                <!-- Campo: Mensagem/Observações -->
+                <div class="input-group">
+                    <label for="message">Alguma observação ou preferência de horário? (Opcional)</label>
+                    <textarea id="message" name="message" rows="4"
+                        placeholder="Ex: Prefiro no período da tarde, se possível com a profissional Ana."></textarea>
+                </div>
+
+                <!-- Botão Enviar -->
+                <div class="text-center">
+                    <button type="submit" class="btn-submit">Solicitar Agendamento via WhatsApp</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Completo com Menu e Redes Sociais -->
+    <footer>
+        <div class="container footer-grid">
+
+            <!-- Coluna 1: Logo e Redes Sociais -->
+            <div class="footer-col text-center-mobile">
+                <a href="#" class="footer-logo">
+                    <img src="assets/logo.jpeg" alt="Cantinho da Beleza - Logo Rodapé">
+                </a>
+                <p class="footer-description">Seu espaço exclusivo de autocuidado, bem-estar e realce da beleza natural.
+                </p>
+
+                <!-- Ícones de Redes Sociais (SVG Nativo) -->
+                <div class="footer-socials">
+                    <!-- Instagram -->
+                    <a href="https://instagram.com" target="_blank" aria-label="Siga-nos no Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <!-- Facebook -->
+                    <a href="https://facebook.com" target="_blank" aria-label="Curta nossa página no Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <!-- Pinterest (Muito usado para inspirações de salão!) -->
+                    <a href="https://tiktok.com/@seu_usuario" target="_blank" aria-label="Siga nosso TikTok">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Coluna 2: Menu Institucional (Quick Links) -->
+            <div class="footer-col">
+                <h3>Navegação</h3>
+                <ul class="footer-list">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#antes-depois">Antes e Depois</a></li>
+                    <li><a href="#depoimentos">Depoimentos</a></li>
+                    <li><a href="#contato">Agendamento</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 3: Horários de Funcionamento -->
+            <div class="footer-col">
+                <h3>Funcionamento</h3>
+                <ul class="footer-list">
+                    <li><strong>Terça a Sexta:</strong> 09h às 19h</li>
+                    <li><strong>Sábado:</strong> 08h às 18h</li>
+                    <li><strong>Dom e Seg:</strong> Fechado</li>
+                </ul>
+            </div>
+
+            <!-- Coluna 4: Localização e Contato -->
+            <div class="footer-col">
+                <h3>Contato</h3>
+                <ul class="footer-list">
+                    <li><a href="https://wa.me/5511999999999" target="_blank">📱 (11) 99999-9999</a></li>
+                    <li>📍 Av. Paulista, 1000</li>
+                    <li>🏙️ São Paulo - SP</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Linha de Direitos Autorais -->
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2026 Cantinho da Beleza. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
